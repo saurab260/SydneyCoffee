@@ -33,8 +33,9 @@ namespace SydneyCoffee
 
             bool continueAdding = true;
             int customerCount = 0;
-
-            Console.WriteLine("\t\t\t\tWelcome to use Sydney Coffee Program\n");
+ Console.WriteLine("\t\t\t\tWelcome to use Sydney Coffee Program");
+            Console.WriteLine("\t\t\t\tDeveloped by saurab260");  // ← CHANGE 1
+            Console.WriteLine();                                  // ← CHANGE 1
             while (continueAdding)
             {
                 customerCount++;
@@ -120,6 +121,8 @@ namespace SydneyCoffee
             // CHANGE 2: Display total number of customers
             Console.WriteLine($"\nTotal number of customers processed: {customers.Count}");
 
+             Console.WriteLine("\nThank you for using Sydney Coffee Program!");  // ← CHANGE 2
+            Console.WriteLine("Have a great day!");                            // ← CHANGE 2
             Console.WriteLine("\nPress any key to exit...");
             Console.ReadKey();
         }
